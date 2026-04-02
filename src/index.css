@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap');
+
+:root {
+  --bg-primary: #F8F7F3;
+  --bg-green: #DDF0DE; /* Light green for pills/capsules */
+  --text-dark: #1F1F1F;
+  --text-gray: #666666;
+  --color-orange: #FF7B54;
+  --color-red: #FF5E5B;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif; /* For the squiggly accents or some specific text if needed, mostly we use sans */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.pill {
+  background-color: var(--bg-green);
+  border-radius: 9999px;
+  padding: 0 0.25em;
+  display: inline-block;
+  line-height: 1.1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
